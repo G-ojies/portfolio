@@ -147,7 +147,7 @@ export const experience = {
   roles: [
     {
       title: 'ICT Intern',
-      org: 'Charlvon Energy, ICT Department',
+      org: 'Charlvon Limited, ICT Department',
       period: 'June to November 2026 (six months)',
       points: [
         'Supported the ICT department with day-to-day IT work, including keeping the asset and device records up to date and formatting company documents.',
