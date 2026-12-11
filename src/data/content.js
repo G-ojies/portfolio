@@ -144,6 +144,27 @@ export const portfolio = {
 
 export const experience = {
   heading: 'Experience',
+  roles: [
+    {
+      title: 'ICT Intern',
+      org: 'Charlvon Energy, ICT Department',
+      period: 'June to November 2026 (six months)',
+      points: [
+        'Prepared the IT asset valuation (240+ items of equipment and 79 smartphones) with a schedule of changes reconciling each revision.',
+        'Built the device and MAC address register used to track company hardware on the network.',
+        'Standardised the operations manual into one controlled document of 162 SOPs with a hyperlinked table of contents and a 136-term glossary, scripting the formatting in Python over the Word XML.',
+      ],
+    },
+    {
+      title: 'Independent Software Engineer and Security Researcher',
+      org: 'GreYat Labs, Remote',
+      period: 'Ongoing',
+      points: [
+        'Designed and published more than twenty open-source projects across on-chain infrastructure, applied AI and data tooling.',
+        'Ran independent security reviews of third-party codebases and delivered findings reports with reproductions, impact and fixes.',
+      ],
+    },
+  ],
   intro:
     "In the course of this awesome journey, I've not been scared to try out new things and ideas. Listed here are relevant tech, languages and frameworks I have theoretical and practical knowledge of. The list isn't exhaustive as some were deliberately left out.",
   skills: [
