@@ -150,9 +150,7 @@ export const experience = {
       org: 'Charlvon Energy, ICT Department',
       period: 'June to November 2026 (six months)',
       points: [
-        'Prepared the IT asset valuation (240+ items of equipment and 79 smartphones) with a schedule of changes reconciling each revision.',
-        'Built the device and MAC address register used to track company hardware on the network.',
-        'Standardised the operations manual into one controlled document of 162 SOPs with a hyperlinked table of contents and a 136-term glossary, scripting the formatting in Python over the Word XML.',
+        'Supported the ICT department with day-to-day IT work, including keeping the asset and device records up to date and formatting company documents.',
       ],
     },
     {
